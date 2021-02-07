@@ -2,7 +2,7 @@
 This App contains these Parts:
 - World Map
 - Germany Map (beta)
-- Statitistic Chooser
+- Statistic Chooser
 - Statistic
 - Favourite Statistic
 - History Statistic
