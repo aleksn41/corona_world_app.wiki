@@ -1,4 +1,4 @@
-### The Favourite Statistic allows you to see all favourite entries of [History Statistic](https://github.com/aleksn41/corona_world_app/wiki/History-Statistic)
+### The Favourite Statistic allows you to see all favourite entries of [History Statistic](https://github.com/aleksn41/corona_world_app/wiki/8\)-History-Statistic)
 ## Functionality
 - See all favourite entries
 - Go to the corresponding Statistic by clicking on it
