@@ -1,0 +1,1 @@
+Click [here](https://github.com/aleksn41/corona_world_app/wiki/Overview) for a quick overview.
