@@ -1,8 +1,7 @@
-# Overview
 This App contains these Parts:
 - World Map
 - Germany Map (beta)
-- Statistic Chooser
+- [Statistic Chooser](https://github.com/aleksn41/corona_world_app/wiki/Statitistic-Chooser)
 - Statistic
 - Favourite Statistic
 - History Statistic
