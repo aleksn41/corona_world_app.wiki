@@ -22,3 +22,5 @@
   - If the user selects a state this is registered by the listener in the WebView-JavaScript and the passed down as an ISOCountry to the Java code which then sets the BottomSheetView's data
   
  Note that the technical details are largely similar to the world map as they use the same super fragment only with small differences in the final implementation.
+## Made by
+Thomas Meier
