@@ -23,7 +23,7 @@
   - In the event of an Exception the error is catched and properly displayed (in case it was unexpected a generic UNEXPECTED_ERROR is displayed)
   - If the user selects a state this is registered by the listener in the WebView-JavaScript and the passed down as an ISOCountry to the Java code which then sets the BottomSheetView's data
   
-### Note that the technical details are largely similar to the [Germany Map](https://github.com/aleksn41/corona_world_app/wiki/Germany-Map-(beta)) as they use the same super fragment only with small differences in the final implementation.
+### Note that the technical details are largely similar to the [Germany Map](https://github.com/aleksn41/corona_world_app/wiki/4\)-Germany-Map-(beta)) as they use the same super fragment only with small differences in the final implementation.
 ## Made by
 - Thomas Meier (Logic, Webview and Navigation)
 - Aleksandr Stankoski (BottomSheetView, Layout, Summary Box)
