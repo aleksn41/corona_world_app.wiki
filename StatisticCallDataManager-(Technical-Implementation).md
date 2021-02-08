@@ -2,8 +2,8 @@
 ## Functionality
 - Reading StatisticCall from a file (async in Chunks)
 - Adding and Deleting StatisticCall
-- marking/unmarking StatisticCall as favourite
-- saving Data to a File (async)
+- Marking/unmarking StatisticCall as favourite
+- Saving Data to a File (async)
 
 ## Features
 - Uses a session mechanism, in which saving resets the session
