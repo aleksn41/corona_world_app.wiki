@@ -1,5 +1,5 @@
 This App contains these Parts:
-- World Map
+- [World Map](https://github.com/aleksn41/corona_world_app/wiki/World-Map)
 - [Germany Map (beta)](https://github.com/aleksn41/corona_world_app/wiki/Germany-Map-(beta))
 - [Statistic Chooser](https://github.com/aleksn41/corona_world_app/wiki/Statitistic-Chooser)
 - Statistic
