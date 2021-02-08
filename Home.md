@@ -1,7 +1,13 @@
 # Welcome to the corona_world_app wiki!
-This app is designed to keep track of the current spread of corona and keep the user informed about how different countries are handling the situation. In this app the user can: 
-- get information about the spread of corona through a world map
-- get information about the spread of corona in germany (also through a map)
-- create their own statistics to get a detailed overview of past and present data for one or multiple countries
-- quickly reopen their old statistics for convenience
+
+With the Corona World App you can learn all about the current Spread of the Corona Virus in the World.
+
+Main Features:
+
+    A Heat Map of the current Spread of the Virus all over the World for the current Day
+    A more in-depth look into the current Situation of the Country by selecting it on the Map
+    User created Statistics, where the User can get all kinds of different Data of the current Day or of the Past
+    History of all your customized Statistics
+    Favourites for your favourite custom made Statistic
+
 For additional info check out the [Overview](https://github.com/aleksn41/corona_world_app/wiki/Overview) or [Readme](https://github.com/aleksn41/corona_world_app).
