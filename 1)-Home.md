@@ -10,4 +10,4 @@ Main Features:
 - **History** of all your customized Statistics
 - **Favourites** for your favourite custom made Statistic
 
-For additional info check out the [Overview](https://github.com/aleksn41/corona_world_app/wiki/Overview) or [Readme](https://github.com/aleksn41/corona_world_app).
+For additional info check out the [Overview](https://github.com/aleksn41/corona_world_app/wiki/2\) Overview) or [Readme](https://github.com/aleksn41/corona_world_app).
