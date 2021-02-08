@@ -1,4 +1,4 @@
-# Welcome to the corona_world_app wiki!
+# Welcome to the Corona World App wiki!
 
 With the Corona World App you can learn all about the current Spread of the Corona Virus in the World.
 
