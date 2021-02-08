@@ -17,7 +17,7 @@
   - The summary box is a sticky TextView with background
 
 - ### Implementation
-  - The data for the map is gotten by the MapViewModel supporting both maps (it uses the APIManager class in the background)
+  - The data for the map is gotten by the MapViewModel supporting both maps (it uses the [APIManager](https://github.com/aleksn41/corona_world_app/wiki/API-Handling) class in the background)
   - In the event of an Exception the error is catched and properly displayed (in case it was unexpected a generic UNEXPECTED_ERROR is displayed)
   - If the user selects a state this is registered by the listener in the WebView-JavaScript and the passed down as an ISOCountry to the Java code which then sets the BottomSheetView's data
   
