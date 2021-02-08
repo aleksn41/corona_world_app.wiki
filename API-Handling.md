@@ -12,7 +12,8 @@
 - ### Layout
     NONE
 - ### Implementation
-   - At the heart of API Handling is the APIManger which controls all calls and returns from different APIs, here are also all the important constants and variables (e.g. cache enabled) saved
+   - At the heart of API Handling is the APIManger which controls all calls and returns from different APIs
+   - The APIManager also saves all the important constants and variables (e.g. cache enabled)
    - All API-returns run through a parsing process and are mapped accordingly (if necessary)
    - After parsing and mapping the data is filled into a DTO (Country / TimeFramedCountry) and then returned to where it is needed
 
