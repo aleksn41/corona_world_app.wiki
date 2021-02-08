@@ -1,4 +1,5 @@
-### The Statistic shows the user a pie, bar or line chart with the data the user requested through the [Statistic Chooser](https://github.com/aleksn41/corona_world_app/wiki/Statitistic-Chooser)
+### The Statistic shows the user a pie, bar or line chart with the data the user requested through the [Statistic Chooser](https://github.com/aleksn41/corona_world_app/wiki/Statitistic-Chooser) or the "GO TO STATISTICS" button of the [World Map](https://github.com/aleksn41/corona_world_app/wiki/World-Map)
+
 ## Functionality
 - Displays a pie, bar or line chart which colors and places all labels according to the user's input
 - Colors for the lines, bars and pie pieces change with the theme (dark or light)
