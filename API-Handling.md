@@ -5,7 +5,7 @@
 - Saves all important constants and variables related to API-Calls and Cache
 
 ## Features
-- The main feature of the API Handling is that it can call an API interprete the result and then pass the parsed data to the according ViewModel (or throw an Exception if needed)
+- The main feature of the API Handling is that it can call an API, interprete the result and then pass the parsed data to the according ViewModel (or throw an Exception if needed)
 - The API Handling also uses async calls to decrease loading/waiting time whenever possible
 
 ## Technical Details
