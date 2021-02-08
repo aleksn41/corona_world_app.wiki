@@ -21,5 +21,7 @@
     - When the User long clicks an item, an Actionmode is triggered that allows the user to interact with the selected item(s)
     - When the Actionmode is activated, the clicking of an item selects the item, instead of going to the statistic
     - When the user deletes or toggles the favourite mark, the information is send to the [StatisticCallDataManager](https://github.com/aleksn41/corona_world_app/wiki/StatisticCallDataManager-(Technical-Implementation)) to handle 
+
+**Note that this implementation is almost the same as the [Favourite Statistic](https://github.com/aleksn41/corona_world_app/wiki/Favourite-Statistic) since their only difference is the data displayed in the RecyclerView**
 ## Made by
 Aleksandr Stankoski
