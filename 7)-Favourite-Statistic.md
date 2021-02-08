@@ -22,7 +22,7 @@
     - When the Actionmode is activated, the clicking of an item selects the item, instead of going to the statistic
     - When the user deletes or toggles the favourite mark, the information is send to the [StatisticCallDataManager](https://github.com/aleksn41/corona_world_app/wiki/StatisticCallDataManager-(Technical-Implementation)) to handle 
 
-**Note that this implementation is almost the same as the [History Statistic](https://github.com/aleksn41/corona_world_app/wiki/History-Statistic) since their only difference is the data displayed in the RecyclerView**
+**Note that this implementation is almost the same as the [History Statistic](https://github.com/aleksn41/corona_world_app/wiki/8\)-History-Statistic) since their only difference is the data displayed in the RecyclerView**
 ## Made by
 Aleksandr Stankoski
  
