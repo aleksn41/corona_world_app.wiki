@@ -23,4 +23,5 @@
   
  Note that the technical details are largely similar to the world map as they use the same super fragment only with small differences in the final implementation.
 ## Made by
-Thomas Meier
+Thomas Meier (Logic, Webview and Navigation)
+Aleksandr Stankoski (BottomSheetView, Layout, Summary Box)
